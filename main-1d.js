@@ -9,7 +9,7 @@ import {Br, Button, Canvas, Option} from '/js/dom.js';
 import {assert} from '/js/util.js';
 import {svd} from './svd.js';
 import {getIDs, removeFromParent, show, hide, hidden} from '/js/util.js';
-import {GLUtil} from '/js/gl-util.js';
+import {GLUtil} from '/js/gl/gl.js';
 import {Mouse3D} from '/js/mouse3d.js';
 import {makeExplicitMethods} from './explicit_methods.js';
 import {fluxMethods} from './flux_methods.js';

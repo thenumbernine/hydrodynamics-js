@@ -11,11 +11,11 @@ in case of accuracy issues, check out view-source:http://hvidtfeldts.net/WebGL-D
 
 import {Canvas, Option} from '/js/dom.js'
 import {getIDs, removeFromParent, show, hide, hidden, merge} from '/js/util.js';
-import {GLUtil} from '/js/gl-util.js';
-import {makeGradient} from '/js/gl-util-Gradient.js';
-import {makeFloatTexture2D} from '/js/gl-util-FloatTexture2D.js';
-import {makeKernel} from '/js/gl-util-Kernel.js';
-import {makeUnitQuad} from '/js/gl-util-UnitQuad.js';
+import {GLUtil} from '/js/gl/gl.js';
+import {makeGradient} from '/js/gl/Gradient.js';
+import {makeFloatTexture2D} from '/js/gl/FloatTexture2D.js';
+import {makeKernel} from '/js/gl/Kernel.js';
+import {makeUnitQuad} from '/js/gl/UnitQuad.js';
 import {Mouse3D} from '/js/mouse3d.js';
 
 const ids = getIDs();

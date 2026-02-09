@@ -12,8 +12,8 @@ http://people.nas.nasa.gov/~pulliam/Classes/New_notes/euler_notes.pdf also does 
 */
 import {Br, Button, Option, Canvas} from '/js/dom.js';
 import {getIDs, removeFromParent, show, hide, hidden} from '/js/util.js';
-import {GLUtil} from '/js/gl-util.js';
-import {makeGradient} from '/js/gl-util-Gradient.js';
+import {GLUtil} from '/js/gl/gl.js';
+import {makeGradient} from '/js/gl/Gradient.js';
 import {Mouse3D} from '/js/mouse3d.js';
 import {makeExplicitMethods} from './explicit_methods.js';
 import {fluxMethods} from './flux_methods.js';
