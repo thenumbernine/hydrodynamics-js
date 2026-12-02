@@ -1,4 +1,4 @@
-[![Donate via Stripe](https://img.shields.io/badge/Donate-Stripe-green.svg)](https://buy.stripe.com/00gbJZ0OdcNs9zi288)<br>
+[![BuyMeACoffee](https://img.shields.io/badge/BuyMeA-Coffee-tan.svg)](https://buymeacoffee.com/thenumbernine)<br>
 
 ### Learning Hydrodynamics ###
 
@@ -10,9 +10,9 @@ Screenshot is from a 2048x2048 Roe scheme with superbee flux limiter of a square
 Learning about donor cell advection, slope and flux limiters.
 I currently have a Burgers and Roe solver with flux limiter implemented.
 
-Sources: 
-* Duellemond, 2009. Lecture on Hydrodynamics II http://www.mpia-hd.mpg.de/homes/dullemon/lectures/hydrodynamicsII/ 
-* http://www.cfdbooks.com/cfdcodes.html 
+Sources:
+* Duellemond, 2009. Lecture on Hydrodynamics II http://www.mpia-hd.mpg.de/homes/dullemon/lectures/hydrodynamicsII/
+* http://www.cfdbooks.com/cfdcodes.html
 * Toro, 1999, "Riemann Solvers and Numerical Methods for Fluid Dynamics"
 * http://people.nas.nasa.gov/~pulliam/Classes/New_notes/euler_notes.pdf
 
